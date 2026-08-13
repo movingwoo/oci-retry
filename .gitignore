@@ -1,0 +1,31 @@
+# Local environment files (commit examples only)
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!*.env.example
+
+# Machine-specific launchd configuration (commit examples only)
+*.plist
+!*.plist.example
+
+# Runtime output
+*.log*
+SUCCESS.txt
+
+# Local tool and editor settings
+.claude/
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Private keys and local OCI credentials
+.oci/
+*.pem
+*.key
+id_rsa
+id_ed25519
